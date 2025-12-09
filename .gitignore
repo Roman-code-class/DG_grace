@@ -1,0 +1,35 @@
+# dependencies
+/node_modules
+/client/node_modules
+/server/node_modules
+
+# production build
+dist
+build
+
+# env
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# editor
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# Nest build
+/server/dist
+
+# Vite
+/client/.vite
